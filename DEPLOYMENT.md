@@ -32,7 +32,7 @@ This guide walks you through deploying the MAXPROFIT AI Trading platform to prod
 
 Once your project is ready, navigate to **Settings > API**:
 
-- **Project URL**: `https://your-project-id.supabase.co`
+- **Project URL**: `https://zfzplbyrizoubmampieh.supabase.co`
 - **Anon/Public Key**: `eyJ...` (public, safe to expose)
 - **Service Role Key**: `eyJ...` (secret, never expose in client code)
 
@@ -68,10 +68,10 @@ This will open a browser window for authentication.
 
 ```bash
 cd /path/to/MAXPROFIT-AUTOMATED-AI-TRADING
-supabase link --project-ref your-project-id
+supabase link --project-ref zfzplbyrizoubmampieh
 ```
 
-Replace `your-project-id` with the ID from your project URL (the part before `.supabase.co`).
+The project ref is `zfzplbyrizoubmampieh` (the part before `.supabase.co`).
 
 When prompted for the database password, enter the password you created in Step 1.1.
 
@@ -174,9 +174,9 @@ Edit the `.env` file with your Supabase credentials:
 
 ```env
 # Supabase Configuration
-VITE_SUPABASE_URL=https://your-project-id.supabase.co
-VITE_SUPABASE_PUBLISHABLE_KEY=your_anon_key_here
-VITE_SUPABASE_PROJECT_ID=your_project_id
+VITE_SUPABASE_URL=https://zfzplbyrizoubmampieh.supabase.co
+VITE_SUPABASE_PUBLISHABLE_KEY=your_publishable_or_anon_key_here
+VITE_SUPABASE_PROJECT_ID=zfzplbyrizoubmampieh
 
 # Optional: For admin setup script
 SUPABASE_SERVICE_ROLE_KEY=your_service_role_key_here

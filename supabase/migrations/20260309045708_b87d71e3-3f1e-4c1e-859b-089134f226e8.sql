@@ -1,1 +1,5 @@
-UPDATE transactions SET admin_notes = 'ACTIVATION FEE REQUIRED', status = 'pending' WHERE id = '862df630-f205-4c60-8f92-072386996d93';
+-- The original one-off transaction activation-fee update is intentionally omitted.
+DO $$
+BEGIN
+  RAISE NOTICE 'Skipping one-off transaction update; no transaction was changed.';
+END $$;

@@ -206,11 +206,13 @@ npm install
 npm run dev
 ```
 
-### Environment Variables
-The following environment variables are automatically configured via Lovable Cloud:
-- `VITE_SUPABASE_URL`
-- `VITE_SUPABASE_PUBLISHABLE_KEY`
-- `VITE_SUPABASE_PROJECT_ID`
+### Supabase Environment Variables
+Configure these values for your own Supabase project in your local and deployment environments:
+- `VITE_SUPABASE_URL=https://zfzplbyrizoubmampieh.supabase.co`
+- `VITE_SUPABASE_PUBLISHABLE_KEY` — your project's publishable (or legacy anon) key
+- `VITE_SUPABASE_PROJECT_ID=zfzplbyrizoubmampieh`
+
+The publishable/anon key must be obtained from the Supabase project settings; do not put keys in source control.
 
 ### Admin Access
 
