@@ -43,7 +43,7 @@ USING (
 );
 
 -- RLS Policy: Admins can view all KYC documents for review
-CREATE POLICY "Admins can view all KYC documents"
+CREATE POLICY "Admins can view all KYC documents in kyc bucket"
 ON storage.objects FOR SELECT
 TO authenticated
 USING (
